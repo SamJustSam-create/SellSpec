@@ -218,7 +218,7 @@ jobs:
 
       # The release is created as a draft so that nothing becomes public until every asset is attached.
       - name: Create draft release with all assets
-        uses: softprops/action-gh-release@3bb12739c298aeb8a4eeaf626c5b8d85266b0e65 # v2.6.2
+        uses: softprops/action-gh-release@4b16ca36ffa01f3b44351ceb81325d21f48602d5 # v3.1.1
         with:
           draft: true
           name: SellSpec ${{ needs.build.outputs.version }}
